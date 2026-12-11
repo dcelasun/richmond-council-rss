@@ -4,7 +4,7 @@ go 1.26.4
 
 require (
 	golang.org/x/net v0.65.0
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
